@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Free printable coloring pages from Happy Coloring Star. Download, watch, and color along!"
+    />
+    <title>Happy Coloring Star | Free Printable Coloring Pages</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <header class="hero">
+      <span class="sparkle sparkle--one" aria-hidden="true">✦</span>
+      <span class="sparkle sparkle--two" aria-hidden="true">✧</span>
+      <div class="hero__content">
+        <img
+          class="hero__logo"
+          src="assets/logo/happy-star.png"
+          alt="Happy Star mascot"
+          width="220"
+          height="220"
+        />
+        <div class="hero__copy">
+          <p class="eyebrow">Welcome, little artists!</p>
+          <h1>Happy Coloring Star</h1>
+          <p class="tagline">Color <span>•</span> Learn <span>•</span> Play</p>
+          <p class="intro">Free printable coloring pages to color along with our videos!</p>
+          <a class="button button--primary" href="#printables">Find a coloring page</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="printables section" id="printables" aria-labelledby="printables-title">
+        <div class="section__heading">
+          <p class="eyebrow">Pick, print &amp; color</p>
+          <h2 id="printables-title">Free Coloring Pages</h2>
+          <p>Choose a picture and download the matching printable JPG.</p>
+        </div>
+
+        <ul class="printable-list">
+          <li class="printable-item" id="butterfly">
+            <img
+              class="printable-item__image"
+              src="printables/ep001-butterfly_s.jpg"
+              alt="Preview of the butterfly coloring page"
+            />
+            <div class="printable-item__body">
+              <p class="episode">Episode 001</p>
+              <h3>Butterfly</h3>
+            </div>
+            <a class="button button--download" href="printables/ep001-butterfly.jpg" download>
+              Download JPG
+            </a>
+          </li>
+
+          <li class="printable-item" id="ladybug">
+            <img
+              class="printable-item__image"
+              src="printables/ep002-ladybug_s.jpg"
+              alt="Preview of the ladybug coloring page"
+            />
+            <div class="printable-item__body">
+              <p class="episode">Episode 002</p>
+              <h3>Ladybug</h3>
+            </div>
+            <a class="button button--download" href="printables/ep002-ladybug.jpg" download>
+              Download JPG
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="youtube section" aria-labelledby="youtube-title">
+        <div class="youtube__star" aria-hidden="true">★</div>
+        <div>
+          <h2 id="youtube-title">Watch and color with Happy Star!</h2>
+          <p>Follow along with cheerful coloring videos made for little artists.</p>
+        </div>
+        <!-- Replace # with the official YouTube channel URL when available. -->
+        <a class="button button--youtube" href="#" aria-label="Happy Coloring Star YouTube channel">
+          YouTube Channel
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p><span aria-hidden="true">★</span> © 2026 Start Coloring. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
